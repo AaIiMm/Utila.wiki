@@ -1,0 +1,8 @@
+There is only two functions for now:
+====================================
+
+# MinToMax:
+it is used to render a list of numbers in the order <<<
+
+# MaxToMix
+it is used to render a list of numbers in the order >>>
